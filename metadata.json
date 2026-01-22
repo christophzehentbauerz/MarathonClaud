@@ -1,0 +1,7 @@
+{
+  "name": "Marathon Intelligence Platform",
+  "description": "An advanced marathon training dashboard featuring adaptive planning, physiological analysis, and an AI-powered coaching assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
